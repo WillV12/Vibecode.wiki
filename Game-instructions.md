@@ -1,5 +1,3 @@
-<body>
-  <div class="container">
     <h1>🌕 Moon Lander</h1>
     <p class="intro">
       A retro-inspired Moon Lander game built with <span class="highlight">JavaScript</span> and <span class="highlight">p5.js</span>.<br>
@@ -31,7 +29,7 @@
       <li>🔄 Pull off <span class="highlight">full flips</span> in the air for trick points.</li>
       <li>🎯 Get close to asteroids without hitting them for <span class="highlight">near miss bonuses</span>.</li>
     </ul>
-  </div>
+
 
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
@@ -97,4 +95,3 @@
       color: #fff;
     }
   </style>
-</body>
