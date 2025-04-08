@@ -1,4 +1,4 @@
-<h1>🚀 Deploying Moon Lander</h1>
+<h1>Deploying Moon Lander</h1>
     <ol>
       <li><span class="highlight">Download</span> the ZIP folder containing the game files.</li>
       <li><span class="highlight">Unzip</span> the folder to your desired location.</li>
